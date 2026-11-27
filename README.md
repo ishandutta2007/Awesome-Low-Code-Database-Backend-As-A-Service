@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Low-Code-Database-Backend-As-A-Service/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Low-Code-Database-Backend-As-A-Service?style=social" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Low-Code-Database-Backend-As-A-Service/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Low-Code-Database-Backend-As-A-Service?style=social" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Low-Code-Database-Backend-As-A-Service/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Low-Code-Database-Backend-As-A-Service?style=social" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -62,7 +62,7 @@ Commercial, fully managed cloud Backend-as-a-Service (BaaS) providers, serverles
 
 ## 🔓 Open-Source Equivalents & Tools
 
-Free and open-source software (FOSS) Backend-as-a-Service platforms, single-file Go/Rust backends, Airtable-like low-code database UIs, and instant API engines. Repositories in each category are sorted in **descending order by GitHub star count**. Each repo is equipped with a direct link to its stargazers page.
+Free and open-source software (FOSS) Backend-as-a-Service platforms, single-file Go/Rust backends, Airtable-like low-code database UIs, and instant API engines. Repositories in each category are sorted in **descending order by GitHub Stars_Count**. Each repo is equipped with a direct link to its stargazers page.
 
 ### 🚀 Full-Stack Open-Source Backend-as-a-Service (BaaS)
 
@@ -134,7 +134,7 @@ Free and open-source software (FOSS) Backend-as-a-Service platforms, single-file
 Contributions are warmly welcomed! 💖 Feel free to open a Pull Request to add more open-source Backend-as-a-Service platforms, low-code databases, instant API generators, or sync engines.
 
 1. 🍴 Fork the repository.
-2. 📝 Add your project under the appropriate category in sorted order (by stars) with a concise description and star badge.
+2. 📝 Add your project under the appropriate category in sorted order (by stars) with a concise description and Stars_Badge.
 3. 🚀 Submit a Pull Request.
 
 ---
